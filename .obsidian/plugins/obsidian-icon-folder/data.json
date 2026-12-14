@@ -20,7 +20,18 @@
       "right": 2,
       "bottom": 2,
       "left": 2
-    }
+    },
+    "migrated": true,
+    "iconPacksPath": ".obsidian/plugins/obsidian-icon-folder/icons",
+    "emojiStyle": "none",
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false
   },
   "02 Action": "RiFireLine",
   "03 Periodic": "RiCalendarLine",

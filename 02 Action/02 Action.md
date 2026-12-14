@@ -1,4 +1,7 @@
 ---
+banner: "https://i.redd.it/ghbmrbnbhba81.png"
+---
+---
 tag: dashboard
 cssClasses: row-alt, table-small, table-max
 banner: https://i.redd.it/ghbmrbnbhba81.png
